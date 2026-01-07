@@ -1,0 +1,11 @@
+{
+  "name": "varlock-repro",
+  "type": "module",
+  "scripts": {
+    "dev": "APP_ENV=development bun test.ts",
+    "prod": "APP_ENV=production bun test.ts"
+  },
+  "dependencies": {
+    "varlock": "^0.1.4"
+  }
+}

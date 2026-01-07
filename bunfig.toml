@@ -1,0 +1,3 @@
+# Disable Bun's automatic .env loading to let Varlock manage environments
+env = false
+preload = ["varlock/auto-load"]
